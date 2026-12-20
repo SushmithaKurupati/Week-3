@@ -1,0 +1,96 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    padding: 10px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkgreen;
+    margin-top: 30px;
+}
+
+/* Exercise 2: Font Properties */
+
+/* Font Family */
+.font-family {
+    font-family: Georgia, serif;
+}
+
+/* Font Size */
+.font-size {
+    font-size: 24px;
+}
+
+/* Font Weight */
+.font-weight {
+    font-weight: bold;
+}
+
+/* Font Style */
+.font-style {
+    font-style: italic;
+}
+
+/* Exercise 3: Text Alignment */
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+/* Text Decoration */
+.underline {
+    text-decoration: underline;
+}
+
+.overline {
+    text-decoration: overline;
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+/* Text Transformation */
+.uppercase {
+    text-transform: uppercase;
+}
+
+.lowercase {
+    text-transform: lowercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+/* Exercise 4: Letter and Word Spacing */
+.letter-spacing {
+    letter-spacing: 5px;
+}
+
+.word-spacing {
+    word-spacing: 15px;
+}
+
+/* Exercise 5: Google Font */
+.google-font {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: purple;
+}

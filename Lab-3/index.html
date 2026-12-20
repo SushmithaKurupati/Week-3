@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positioning and Float</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Fixed Header -->
+    <header class="header">
+        <h2>CSS Positioning Demo</h2>
+    </header>
+
+    <main>
+
+        <!-- Exercise 1: Static and Relative -->
+        <h2>1. Static and Relative Positioning</h2>
+
+        <div class="static-box">
+            Static Position
+        </div>
+
+        <div class="relative-box">
+            Relative Position
+        </div>
+
+        <div class="static-box">
+            Another Static Box
+        </div>
+
+        <!-- Exercise 2: Float -->
+        <h2>2. Float Image to Left</h2>
+
+        <div class="float-section">
+            <img src="image.jpg"
+                 alt="Sample Image"
+                 class="float-image">
+
+            <p>
+                CSS stands for Cascading Style Sheets.
+                It is used to design and style web pages.
+                CSS allows developers to control colors,
+                fonts, spacing and layouts. The float
+                property allows an image to move to the
+                left or right of a paragraph, allowing
+                text to wrap around the image.
+            </p>
+        </div>
+
+        <div style="clear: both;"></div>
+
+        <!-- Exercise 3: Absolute Positioning -->
+        <h2>3. Two Column Layout</h2>
+
+        <div class="container">
+
+            <div class="sidebar">
+                <h3>Sidebar</h3>
+                <p>Home</p>
+                <p>About</p>
+                <p>Services</p>
+                <p>Contact</p>
+            </div>
+
+            <div class="content">
+                <h3>Main Content</h3>
+                <p>
+                    This is the main content area.
+                    The sidebar is positioned absolutely
+                    inside the parent container.
+                    The content area takes the remaining
+                    available width.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Exercise 4: Fixed Header -->
+        <h2>4. Fixed Header</h2>
+
+        <p>
+            Scroll down the webpage to observe that
+            the header remains visible at the top.
+        </p>
+
+        <div class="extra-content">
+            <h3>Scrolling Content</h3>
+            <p>This section helps demonstrate fixed positioning.</p>
+            <p>CSS positioning is useful for creating webpage layouts.</p>
+            <p>Fixed elements remain in the same position on the screen.</p>
+            <p>Continue scrolling to observe the header.</p>
+            <p>More content for scrolling...</p>
+            <p>More content for scrolling...</p>
+            <p>More content for scrolling...</p>
+        </div>
+
+    </main>
+
+</body>
+</html>

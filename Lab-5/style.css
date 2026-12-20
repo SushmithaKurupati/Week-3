@@ -1,0 +1,61 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: darkgreen;
+    margin-top: 40px;
+}
+
+/* Exercise 1: Button Transition */
+.hover-button {
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.hover-button:hover {
+    background-color: orange;
+}
+
+/* Exercise 2: Rotating Animation */
+.rotate-box {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border: 3px solid blue;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+
+    animation: rotate 2s linear infinite;
+}
+
+/* Keyframes */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,68 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: navy;
+    padding: 10px;
+}
+
+/* Remove bullets and default spacing */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Horizontal Menu */
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+/* Navigation Links */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px;
+    display: block;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+    background-color: lightblue;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Page Content */
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    nav ul {
+        text-align: center;
+    }
+
+}
